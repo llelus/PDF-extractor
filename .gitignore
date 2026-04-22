@@ -1,0 +1,18 @@
+# Python standard gitignore
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.env
+
+# Generated Extraction Output
+extracted_output.md
+extracted_images/
+all_pdfs_extracted*.md
+pdf_images/
+yeni_pdfler_extracted*.md
+
+# System Files
+.DS_Store
+Thumbs.db
